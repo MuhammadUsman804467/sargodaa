@@ -1,0 +1,14 @@
+:root{--bg:#121110;--card:#1f1c19;--text:#f6efe4;--gold:#ffb52e;--red:#d7381f}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--text);font:17px/1.65 "Outfit",sans-serif}
+h1,h2,h3{font-family:Anton,sans-serif;font-weight:400;line-height:1.1;letter-spacing:.01em}h1{font-size:clamp(3rem,8vw,6.5rem)}h2{font-size:clamp(2rem,4vw,3.2rem);margin-bottom:20px}a{color:var(--gold)}
+.demo{background:var(--gold);color:var(--bg);text-align:center;font-size:13px;padding:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:12px 6vw}nav strong{font:1.6rem Anton;margin-right:auto;color:var(--gold)}nav a{color:var(--text);text-decoration:none}nav a[aria-current]{color:var(--gold)}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:6px;padding:11px 20px;font:inherit;cursor:pointer;text-decoration:none;margin:10px 8px 0 0}
+.hero{position:relative;min-height:86vh;display:flex;align-items:center;padding:50px 6vw;overflow:hidden}.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#121110f0,#12111010 70%)}.hero div{position:relative;z-index:1;max-width:560px}
+section,.head{padding:64px 6vw}.alt{background:var(--card)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px;margin-top:20px}article{background:var(--card);border-radius:8px;padding:18px;display:flex;flex-direction:column;gap:6px}.alt article{background:var(--bg)}article img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}article b{color:var(--gold);margin-top:auto}
+input,select,textarea{width:100%;padding:12px;margin:5px 0 12px;background:var(--bg);color:var(--text);border:1px solid #ffffff33;border-radius:6px;font:inherit}form{max-width:520px}
+iframe{width:100%;height:400px;border:0;border-radius:8px}details{border-bottom:1px solid #ffffff22;padding:14px 0}summary{cursor:pointer;font-weight:600}
+dialog{margin:0 0 0 auto;height:100vh;max-height:100vh;width:min(420px,100%);background:var(--card);color:var(--text);border:0;padding:24px;overflow:auto}dialog::backdrop{background:#000b}dialog p button{width:34px;height:34px}
+footer{padding:40px 6vw 100px;border-top:1px solid #ffffff22}
+.bar{position:fixed;bottom:12px;right:12px;z-index:4;display:flex}.bar .btn{box-shadow:0 4px 16px #0008}:focus-visible{outline:2px solid var(--gold)}
